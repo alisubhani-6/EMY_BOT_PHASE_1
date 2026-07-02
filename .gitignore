@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Models
+*.pkl
+*.safetensors
+
+# Large folders
+emy-merged/
+emy-finetuned/
+faceapi_weights/
+data/
+
+# Sessions
+sessions/

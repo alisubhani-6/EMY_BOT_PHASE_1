@@ -1,0 +1,106 @@
+{
+  "total_conversations": 12,
+  "condition_counts": {
+    "anxiety": 3,
+    "normal": 9
+  },
+  "good_responses": [
+    {
+      "timestamp": "2026-05-20T16:18:38.216185",
+      "condition": "anxiety",
+      "severity": "mild",
+      "user_message": "hey i am a student of bnu and i have roll number f2024-1191, how are you dfeeling today",
+      "emy_response": "I'm feeling great, thanks for asking! But I want to talk about what's going\u001b[5D\u001b[K\ngoing on with you. You mentioned you're feeling anxious... Can you tell me \u001b[K\na bit more about what's worrying you?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T16:19:21.689121",
+      "condition": "normal",
+      "severity": "mild",
+      "user_message": "when did i tell you that?",
+      "emy_response": "Don't worry, I must have misread the message! You didn't mention anxiety at\u001b[2D\u001b[K\nat all, actually. Let's start fresh - how are you really doing today? Are y\u001b[1D\u001b[K\nyou feeling overwhelmed with school or something else?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T16:21:44.940897",
+      "condition": "normal",
+      "severity": "mild",
+      "user_message": "no i do have a good academic record i have other issues going on",
+      "emy_response": "It sounds like there's more to the story than what you're sharing right now\u001b[3D\u001b[K\nnow. Can you tell me what these \"other issues\" are that you're dealing with\u001b[4D\u001b[K\nwith?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T16:22:15.019190",
+      "condition": "normal",
+      "severity": "mild",
+      "user_message": "yes i have some bullying issues going on in my school that i am really uncomfortable taking about",
+      "emy_response": "That sounds like a really tough situation to deal with. Bullying can be so \u001b[K\nscary and isolating. Are you feeling safe right now, where you are?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T16:22:51.889559",
+      "condition": "normal",
+      "severity": "mild",
+      "user_message": "i am at my university",
+      "emy_response": "Buddy, I'm glad you felt comfortable enough to share that with me! Being bu\u001b[2D\u001b[K\nbullied in school can be really tough to deal with, especially when it feel\u001b[4D\u001b[K\nfeels like nobody is there to support you. Have you thought about talking t\u001b[1D\u001b[K\nto a trusted teacher, counselor, or even a parent/guardian about what's bee\u001b[3D\u001b[K\nbeen going on? How are you coping with these feelings right now?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T16:23:53.433887",
+      "condition": "normal",
+      "severity": "mild",
+      "user_message": "ok bye i'll talk to you later",
+      "emy_response": "Hey At, I'm glad we can keep talking about this stuff. It takes a lot of co\u001b[2D\u001b[K\ncourage to share what's been going on.\n\nYou're safe here, and I'm not going anywhere. If you need someone to listen\u001b[6D\u001b[K\nlisten or just need some company, I'm here for you.\n\nAre things at least feeling a little better after sharing all that with me?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T19:59:10.217633",
+      "condition": "anxiety",
+      "severity": "mild",
+      "user_message": "tell me what i told you where i study and what's my roll number",
+      "emy_response": "Hey At, I think we took a weird turn here. You shared some really tough stu\u001b[3D\u001b[K\nstuff about bullying in school, and then suddenly asked me about the basics\u001b[6D\u001b[K\nbasics of our conversation? I'm here to listen, but I want to make sure you\u001b[3D\u001b[K\nyou feel safe sharing more with me.\n\nCan you tell me what's going on that made you ask those questions right now\u001b[3D\u001b[K\nnow?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T19:59:53.528508",
+      "condition": "normal",
+      "severity": "mild",
+      "user_message": "what were we up to?",
+      "emy_response": "At, I think we were in the middle of talking about some tough stuff from yo\u001b[2D\u001b[K\nyour school experience. You shared with me that you've been dealing with bu\u001b[2D\u001b[K\nbullying and feeling like nobody's there to support you. Now it seems like \u001b[K\nyou're a bit confused about what we were discussing? Are things at least fe\u001b[2D\u001b[K\nfeeling a little less overwhelming right now?\n\nAre you feeling okay after sharing all that with me, or is something else o\u001b[1D\u001b[K\non your mind?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T20:07:09.128283",
+      "condition": "normal",
+      "severity": "mild",
+      "user_message": "yes that is the case i am feeling better",
+      "emy_response": "I'm so glad to hear that! It means a lot to me that you felt comfortable en\u001b[2D\u001b[K\nenough to share what was going on and that it's starting to feel a little l\u001b[1D\u001b[K\nless overwhelming. What's been helping you cope with those tough feelings l\u001b[1D\u001b[K\nlately?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T20:08:09.094251",
+      "condition": "normal",
+      "severity": "mild",
+      "user_message": "how are you",
+      "emy_response": "Aw, Feeling, I'm doing okay, thanks for asking! But more importantly, how c\u001b[1D\u001b[K\ncan I support you right now? You mentioned earlier that things are feeling \u001b[K\nbetter, but then you asked about the basics of our conversation. What's goi\u001b[3D\u001b[K\ngoing on that made you ask those questions? \n\nAre you thinking maybe we didn't quite cover everything, or is something el\u001b[2D\u001b[K\nelse on your mind?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T20:09:07.707809",
+      "condition": "anxiety",
+      "severity": "mild",
+      "user_message": "i'm strees about my exam tomorrow what do you suggest",
+      "emy_response": "Hey Strees! I can tell you're feeling a bit frazzled with that exam tomorro\u001b[7D\u001b[K\ntomorrow. But let's take a deep breath and zoom out, okay? Worrying about o\u001b[1D\u001b[K\none thing doesn't mean it'll happen. You've handled tough situations before\u001b[6D\u001b[K\nbefore, and you can do it again.\n\nTake a minute to remind yourself of all the things you've prepared for this\u001b[4D\u001b[K\nthis exam. You're ready! And remember, I'm here with you, no matter what. W\u001b[1D\u001b[K\nWhat's going on in that head of yours right now that's making you feel so a\u001b[1D\u001b[K\nanxious?",
+      "engagement": "continued"
+    },
+    {
+      "timestamp": "2026-05-20T20:28:29.457459",
+      "condition": "normal",
+      "severity": "mild",
+      "user_message": "i'm trying to find ways to get rid of this anxiety",
+      "emy_response": "Trying, I can tell you're really struggling with anxiety right now. That mu\u001b[2D\u001b[K\nmust be super overwhelming for you.\n\nIt sounds like you're looking for some strategies to help manage your anxie\u001b[5D\u001b[K\nanxiety. Have you tried anything that's helped in the past, or is there som\u001b[3D\u001b[K\nsomething specific that's been on your mind that's making it harder for you\u001b[3D\u001b[K\nyou to relax?",
+      "engagement": "continued"
+    }
+  ],
+  "patterns_learned": []
+}
